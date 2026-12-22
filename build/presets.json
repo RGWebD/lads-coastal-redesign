@@ -1,0 +1,8 @@
+{"home":{"s":{"wall":1,"cap":1,"tie":1,"pile":1,"build":1,"dock":1,"tide":0.55},"c":{"az":-0.45,"el":0.3,"d":51,"y":-1.5}},
+"seawalls":{"s":{"wall":1,"cap":1,"tie":1,"dock":1,"tide":0.35},"c":{"az":-0.78,"el":0.27,"d":44,"x":-1.5,"y":-1.4}},
+"commercial":{"s":{"wall":1,"cap":1,"build":1,"pile":1,"tide":0.5},"c":{"az":0.38,"el":0.34,"d":46,"x":2.4,"y":-0.4}},
+"foundations":{"s":{"wall":1,"cap":1,"tie":1,"pile":1,"tide":0.5},"c":{"az":0.14,"el":0.1,"d":50,"x":1,"y":-2.2}},
+"washed":{"s":{"ero":1,"tide":0.95},"c":{"az":-0.5,"el":0.36,"d":50,"y":-1.7}},
+"beach":{"s":{"wall":1,"coq":1,"cap":1,"tie":1,"tide":0.7},"c":{"az":-0.8,"el":0.28,"d":40,"y":-1.6}},
+"canal":{"s":{"wall":1,"cap":1,"tie":1,"dock":1,"tide":0.45},"c":{"az":-0.7,"el":0.34,"d":41,"y":-1.6}},
+"inland":{"s":{"wall":1,"cap":1,"build":1,"pile":1,"tide":0.1},"c":{"az":0.3,"el":0.24,"d":42,"x":1,"y":-1.9}}}

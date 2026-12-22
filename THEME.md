@@ -1,24 +1,21 @@
-# Theme sheet: Lad's Coastal Construction
+# Lad's Coastal Construction: theme sheet (v2)
 
-**Idea:** the strip of seawall in their own logo, built full size. Sheets get driven, the cap gets poured, and the page stands on it.
+**The idea:** the site is a working scale model of one waterfront lot. Visitors run the tide, the weather and the job, then dig down through the lot's own soil layers as they scroll.
 
-- **Headlines:** Hepta Slab. Heavy slab that looks cast in concrete, and matches the slab lettering on their machine, door and job signs.
-- **Body:** Sofia Sans Semi Condensed. Plain, readable, related to the narrow letters in "LADS".
-- **Colors:** logo blue #2536a6 (buttons), wet ink #12151c, cast concrete #dedbd3, deep water #12323f, mason's line #d8e64a (thin lines only, the string in their crew photos).
-- **Light:** always from the upper left.
+- **Headlines:** Dela Gothic One, heavy like a decal on an excavator. **Body:** Figtree. **Logo:** redrawn from job photos.
+- **Colors come from the lot:** sunset sky #ffe6d3 to #ffb89a, LADS blue #2536a6, sand #f3dcae, clay #d9955c, red clay #87432b, limestone #efe7d3, aquifer #0b4a57. Safety yellow #e6f03a is only for controls and calls.
+- **Page order is the soil order:** sky, grass, sand, clay, red clay, limestone, aquifer (footer).
+- **Intro:** the ground is laid in layers, then LAD'S is hammered into it.
 
-| Ordinary part | Became |
+| Page | Its own thing to play with |
 | --- | --- |
-| Hero bottom edge | the concrete cap, holding the call buttons |
-| Section divider | the sheet-pile face, with water at its foot |
-| Service menu | a cutaway lot: wall, building, piles |
-| Steps | sheets driven to depth |
-| Reviews | concrete with the timber form pulled off |
-| Town links | coquina blocks laid in courses |
-| Service area map | real Census shoreline |
-| Footer | the contractor's stamp in a slab |
-| 404 | their photo of a washed-out dune walk |
+| Home | Scroll runs the whole job; tide, wall, storm and night controls |
+| Seawalls | Swap vinyl for coquina, raise the tide, pull the wall out |
+| Commercial | Slide to tilt the building up |
+| Foundations | Hold to turn the piles |
+| Services | Fly the camera to each part of the lot |
+| Towns | Real local shoreline, and a model to suit it |
+| Contact and most pages | Sketch the job; the text to Jeffrey writes itself |
+| 404 | Rebuild the washed-out wall |
 
-**One scene per page:** home, wall at sunset. Seawalls, vinyl or coquina on the same shore. Foundations, a pile that turns down through the soil as you scroll. Commercial, the tilt-wall job and its slab. Towns, that town's own water. Contact, their real office door.
-
-**Intro:** sheets drop in, the cap lands, the form comes off the name, then the wall is driven down until its cap is the ledge under the first screen.
+`build/model.js` is the live 3D lot, `build/presets.json` the camera views. The model is an illustration, never shown as a finished job.
